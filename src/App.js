@@ -1,4 +1,4 @@
-import MenuApp from "./component/MenuApp";
+import MenuApp from "./components/MenuApp";
 import "./App.css";
 
 function App() {
